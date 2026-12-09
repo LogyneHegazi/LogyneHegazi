@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @LogyneHegazi
-- 🌱 I’m currently learning Computer Engineering
 - 📫 How to reach me Logynehegazi4@gmail.com
 
 <!---
